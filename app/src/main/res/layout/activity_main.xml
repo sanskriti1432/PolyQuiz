@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_full_animated">
+
+    <!-- App Title -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Poly"
+            android:textColor="@android:color/white"
+            android:textSize="32sp"
+            android:fontFamily="@font/poppins_bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quiz"
+            android:textColor="#3F8CFF"
+            android:textSize="32sp"
+            android:fontFamily="@font/poppins_bold"/>
+    </LinearLayout>
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Elevate Your Knowledge. Start Here."
+        android:textColor="#AAB2C5"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_regular"
+        android:layout_below="@id/header"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Unified Box -->
+    <LinearLayout
+        android:id="@+id/mainCard"
+        android:layout_width="340dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:padding="24dp"
+        android:background="@drawable/box_gradient"
+        android:elevation="8dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:shadowColor="#3F8CFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="8"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Roll Input -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Your Name"
+            android:textColor="@android:color/white"
+            android:textColorHint="#9BA3BA"
+            android:background="@drawable/edittext_modern"
+            android:padding="14dp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginBottom="14dp" />
+        <EditText
+            android:id="@+id/etRoll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Your Roll Number"
+            android:textColor="@android:color/white"
+            android:textColorHint="#9BA3BA"
+            android:background="@drawable/edittext_focus_glow"
+            android:padding="14dp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Branch Spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Branch"
+            android:textColor="#B0B3C2"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Branch Spinner -->
+        <Spinner
+            android:id="@+id/spBranch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spinner_modern"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 🔹 Year Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Year"
+            android:textColor="#B0B3C2"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Year Spinner -->
+        <Spinner
+            android:id="@+id/spYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spinner_modern"
+            android:layout_marginBottom="20dp" />
+
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textAllCaps="false"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/btn_glow_ripple"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Divider -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="or"
+            android:textColor="#8083A2"
+            android:textSize="12sp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Login Redirect -->
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I\'m a Registered User (Login)"
+            android:textColor="#3F8CFF"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+</RelativeLayout>

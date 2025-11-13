@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PolyQuiz</string>
+    <string name="option1">Central Processing Unit</string>
+    <string name="option2">Control Program Unit</string>
+    <string name="option3">Computer Personal Utility</string>
+    <string name="option4">Central Program Unit</string>
+</resources>

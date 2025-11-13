@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.PolyQuiz" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Add the style for your quiz radio buttons below -->
+    <style name="QuizOptionStyle" parent="Widget.AppCompat.CompoundButton.RadioButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">@drawable/radio_button_selector</item> <!-- Custom background for states -->
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">#363A43</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorHint">#A0A3B8</item>
+        <item name="android:textColorSecondary">#B0B4C6</item>
+        <item name="android:button">@null</item> <!-- Hide the default radio button circle -->
+        <item name="android:gravity">center</item>
+    </style>
+
+</resources>
